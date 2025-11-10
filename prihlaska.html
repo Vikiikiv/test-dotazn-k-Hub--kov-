@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Přihláška draka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page">
+  <div class="dragon-form">
+    <form action="https://formsubmit.co/vhubackova@spskt.cz" method="POST">
+    <h2>Přihláška do dračí soutěže</h2>
+
+    <label>Jméno draka*:
+      <input type="text" name="jmeno" required>
+    </label>
+
+    <label>Pohlaví:
+      <input type="radio" name="pohlavi" value="samec"> Samec
+      <input type="radio" name="pohlavi" value="samice"> Samice
+    </label>
+
+    <label>Datum narození:
+      <input type="date" name="narozeni" max="2015-11-10" required>
+    </label>
+
+    <label>Barva šupin:
+      <input type="color" name="barva" style="width:40px; height:40px;">
+    </label>
+
+    <label>Počet sežraných osob:
+      <input type="number" name="sezrani" min="0" max="1000">
+    </label>
+
+    <label>Délka ohnivého dechu (0–100 m):
+      <input type="range" name="dech" min="0" max="100">
+    </label>
+
+    <label><input type="checkbox" name="certifikat"> Mám certifikát nehořlavosti</label>
+
+    <label>Letový kód draka (např. CZ-48P):
+      <input type="text" name="kod" pattern="[A-Z]{2}-[0-9]{1,7}[A-Z]" required>
+    </label>
+
+    <label>Obrázek draka:
+      <input type="file" name="obrazek" accept="image/*">
+    </label>
+
+    <label>Disciplíny:
+      <select name="discipliny" multiple size="3">
+        <option>Plivání ohně na cíl</option>
+        <option>Nejhlasitější řev</option>
+        <option>Let mezi sopkami</option>
+      </select>
+    </label>
+
+    <fieldset class="account">
+      <legend>Účet draka</legend>
+      <label>Email*:
+        <input type="email" name="eemail" placeholder="ohnivy@drak.cz" required>
+      </label>
+
+      <label>Heslo*:
+        <input type="password" name="heslo" required>
+      </label>
+    </fieldset>
+
+    <div class="buttons">
+      <button type="submit">Odeslat přihlášku</button>
+      <button type="reset">Reset</button>
+    </div>
+    <p><a href="index.html">← Zpět na informace</a></p>
+    </form>
+  </div>
+</body>
+</html>
